@@ -1,0 +1,19 @@
+﻿# requirements-merged.txt — your stack + API features (heavier)
+# --- your original deps ---
+openai-whisper
+python-telegram-bot==20.7
+python-dotenv
+pydub
+torch
+torchaudio
+numpy<2.0.0
+
+# --- API + postprocessing deps ---
+fastapi
+uvicorn[standard]
+python-multipart
+faster-whisper
+natasha
+razdel
+pymorphy2
+dawg-python

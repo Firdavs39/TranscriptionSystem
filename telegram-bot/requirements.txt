@@ -1,0 +1,7 @@
+﻿openai-whisper
+python-telegram-bot==20.7
+python-dotenv
+pydub
+torch
+torchaudio
+numpy<2.0.0
